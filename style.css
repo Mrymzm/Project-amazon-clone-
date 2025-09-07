@@ -16,7 +16,7 @@
     width: 100px;
 }
 .logo{
-    background-image: url("logo.png");
+    background-image: url("assets/logo.png");
     background-size: cover;
     height: 50px;
     width: 100%;
@@ -133,7 +133,7 @@ span {
 
 /* hero section */
 .hero-section {
-    background-image: url("Hero_image.jpg");
+    background-image: url("assets/Hero_image.jpg");
     background-size: cover;
     height: 350px;
     display: flex;
@@ -242,7 +242,7 @@ ul {
 }
 
 .logo {
-    background-image: url("logo.png");
+    background-image: url("assets/logo.png");
     background-size: cover;
     height: 50px;
     width: 100px;
